@@ -112,12 +112,6 @@ Record a meeting, or import a recording or a transcript you already have. Notes 
 
 [Meet Foxl Notes](https://foxl.ai/notes) · [Read the Notes guide](https://docs.foxl.ai/docs/notes)
 
-### Code · Give the task some room.
-
-Delegate coding work to agents and review the results in a browser. Foxl Code is a separate cloud service, currently in **private beta** with a waitlist.
-
-[Explore Foxl Code and join the waitlist](https://foxl.ai/code)
-
 ## Your models. Your agents. Your keys.
 
 Foxl Desktop supports three ways to connect a model:
