@@ -6,8 +6,8 @@
 
 <p align="center">
   <strong>Your day. A little lighter.</strong><br />
-  A personal AI agent for research, writing, and everyday work.<br />
-  At home on your desktop. Ready on your phone.
+  Your personal AI agent for orders, bookings, mail, your calendar and meeting notes.<br />
+  It works on your own computer, and your phone keeps you posted.
 </p>
 
 <p align="center">
@@ -24,37 +24,43 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/desktop-dark.webp" />
-    <img src="assets/readme/desktop-light.webp" width="100%" alt="Foxl on a Mac. Asked to check the official pages for three address changes before a move, it worked for 2 minutes 42 seconds in its own browser, recommends doing the USPS mail forwarding tonight, and shows the table it saved to move/address-changes.md: USPS forwarding is $1.25 online and takes 7 to 10 business days to start, the California DMV change is due within 10 days of the move, and updating voter registration is free." />
+    <img src="assets/readme/desktop-light.webp" width="100%" alt="Foxl on a Mac, in a chat called Saturday move checklist. Asked to look through the move folder and say what to get done tonight, Foxl worked for 23 seconds and answers with a table of three tasks, why each is for tonight and how long it takes: book the freight elevator at Maple Street for Saturday 9 to 12, forward the mail to 412 Maple Street, and book the internet install at Maple Street. The rest can wait for its day." />
   </picture>
 </p>
-<p align="center"><sub>One request, three official sites, a saved table and the one step to take tonight. A real run on Foxl 0.9.9 with a sample move; the pages were read on October 31, 2026.</sub></p>
+<p align="center"><sub>One request, a folder of moving notes, and a short table of what to do tonight. The Foxl 0.11.0 desktop app on a made-up week: the names, addresses and the chat's words were written for the picture.</sub></p>
 
-Give Foxl an errand that takes a few websites and some bookkeeping. It reads the pages in its own browser, saves what it found as a file in your workspace, and tells you what to do first. Pick the same chat up on your phone later, and let Notes turn a meeting into action items and a follow-up email.
+Orders, bookings, payments, mail, your calendar. Foxl handles them on your own computer, and your phone keeps you posted. Ask once: Foxl does the errand and brings you one clear card when it needs your OK, on your phone or at your desk. When it is done, the chat says what happened.
 
-On Desktop, your agent runs on your computer. Connect the models you choose, decide which actions need approval, and keep useful context in memory you can inspect.
+Foxl works on your computer by default, and that costs nothing. The Foxl computer can take a chat instead and keep working in the cloud while your Mac sleeps or is away, on your Foxl credits.
 
 ## Get started
 
 | Platform | Download or open |
 | :--- | :--- |
-| **macOS** | [Universal DMG — Apple silicon + Intel][download-macos] |
+| **macOS** | [Universal DMG, Apple silicon and Intel][download-macos] |
 | **Windows** | [Installer][download-windows] · [Portable ZIP][download-windows-portable] |
 | **Linux** | [AppImage][download-linux] |
 | **iPhone & iPad** | [App Store][download-ios-app-store] · [Public TestFlight beta][download-ios] |
-| **Android** | [APK — direct download][download-android] |
+| **Android** | [APK, direct download][download-android] |
 | **Web** | [Open Foxl in your browser][open-web] |
 
-On iPhone and iPad, get Foxl from the App Store where it is offered, or join the TestFlight beta. Android uses an APK that you install directly. [Installation help](https://docs.foxl.ai/docs/get-started/download) · [All releases](https://github.com/foxl-ai/foxl/releases)
+On a Mac with Homebrew:
 
-On Desktop, getting to your first useful conversation takes three steps:
+```sh
+brew install --cask foxl-ai/tap/foxl
+```
 
-1. **Open Foxl.** Install the app for your computer.
-2. **Choose your model.** Connect a supported subscription, add a provider API key, or select a local model.
-3. **Bring a small task.** Ask a question, work through an idea, or give your agent a file to help with.
+Foxl runs on macOS 13 or later, 64-bit Windows 10 or later, and 64-bit x86 Linux. On iPhone and iPad, get Foxl from the App Store where it is offered, or join the TestFlight beta. Android uses an APK that you install directly. [Installation help](https://docs.foxl.ai/docs/get-started/download) · [All releases](https://github.com/foxl-ai/foxl/releases)
 
-> “Use the browser to check the official pages for my USPS, DMV and voter registration address changes. Save a table with each one's cost, deadline and link, then tell me which one to do tonight.”
+On your computer, getting to your first useful conversation takes three steps:
 
-Foxl Desktop is free to download. Your chosen model or transcription provider may charge for its service.
+1. **Open Foxl.** Install the app for your computer and sign in.
+2. **Choose your model.** Foxl's own models run on the free credits your account gets, with no key to set up. You can also connect a ChatGPT subscription, a provider API key, or a model on your own hardware.
+3. **Bring a small task.** Ask a question, plan an errand, or point Foxl at a folder.
+
+> "Saturday's the move. Look through move/ and tell me what I should get done tonight, in a short table (task, why tonight, time it takes), then one sentence on what can wait."
+
+Foxl is free to download, and sells no subscription or credit top-up. A provider you connect yourself may charge for its service.
 
 ## The ideas behind Foxl
 
@@ -62,85 +68,100 @@ Good software should leave you more room for the work that matters. These princi
 
 ### Make room for attention.
 
-Clear type, generous spacing, and focused views make a conversation easier to follow. A familiar workspace gives research, writing, and tools a place to live, with detail available as the work calls for it.
+Clear type, generous spacing, and focused views make a conversation easier to follow. A familiar workspace gives errands, research, writing, and tools a place to live, with detail available as the work calls for it.
 
 ### Keep you in control.
 
-You choose the model and the permissions. Approval controls and visible progress let you understand what your agent is doing and decide how much freedom to give it.
+You choose the model and the permissions. When a step needs your OK, Foxl asks on one clear card, and the chat shows what it did.
 
 ### Let context carry forward.
 
-A useful conversation should help with the next one. Saved memory gives your agent context to draw on, and Desktop Notes can connect a meeting to earlier chats. That memory stays readable and editable as plain Markdown.
+A useful conversation should help with the next one. Saved memory gives your agent context to draw on, and Foxl Notes can connect a meeting to earlier chats. That memory stays readable and editable as plain Markdown.
 
 ### Respect your choices.
 
-Bring an account you already use, choose a provider, or run a model on your own hardware. Work with ordinary files and inspectable memory. The setup should fit the way you work.
+Use Foxl's own models, bring an account you already use, choose a provider, or run a model on your own hardware. Work with ordinary files and inspectable memory. The setup should fit the way you work.
 
-## Built around your work
+## Built around your day
 
-### Desktop · Think it through. Put it to work.
+### Hand it off · Ask once. Approve it in one tap.
 
-Research a question, compare your options, or find the words for a first draft. When the task needs more, your agent can read pages in its own browser, work with local files, and run commands with the permissions you choose. The web pages an answer read are listed under it, so you can check the work.
+Foxl does the errand on your computer: it reads pages in its own browser, works with your files, and runs commands with the permissions you choose.
 
-- **A workspace for the result.** The files your agent writes stay in your workspace, listed beside the chat that made them.
-- **Tools for the next step.** Extend your agent with skills, connect services, and schedule recurring work or a one-time reminder.
-- **Your choice of models.** Move between providers within the same familiar interface.
+- **Buy it, up to a limit you set.** "Reorder the paper towels on Amazon, up to $10." Foxl asks first when the store says the sale is final, when the total is above your limit, or when the purchase comes from a schedule.
+- **Tidy your inbox in one go.** Foxl archives, moves, flags and marks mail read in Outlook or a mailbox it reads with an app password, and never deletes mail. The card that follows lists each change with Undo.
+- **Make the phone call.** Tell Foxl who to call and what to say. You see the number and the message before anything is dialed, and the chat says how the call went. On a Mac, with an iPhone that allows calls on other devices.
+- **Use your apps, too.** Turn on computer use and Foxl works in the apps on your desktop, asking in the chat the first time it needs an app. On Mac, Windows, and Linux on X11. Off until you turn it on.
+- **Your accounts, right in the chat.** When a site or a mailbox needs your sign-in, Foxl asks for it in a card and keeps it in the vault on your computer.
 
-Connect your phone through the Foxl relay and the same chats come with you. Ask for the next step from wherever you are, and your computer does the work.
+[Explore Desktop](https://docs.foxl.ai/docs/desktop) · [Set up your browser](https://docs.foxl.ai/docs/get-started/chrome-extension) · [See how Foxl compares with eight other AI agents](https://foxl.ai/compare)
+
+### The Foxl computer · Keeps going while your Mac sleeps.
+
+In Settings > Computers & models, choose where new chats start: your Mac, which stays free and is the default, or the Foxl computer, which uses your Foxl credits and is always on. Each chat shows where it works, and you can move it. The Foxl computer is yours alone and kept apart from your Mac: it works with what you give it in a chat and the public web, and it never gets your Mac's files or memory.
+
+### On your phone · Your desk keeps working. Take Foxl with you.
+
+Foxl works on your computer and keeps you posted on your phone: the brief a schedule writes, the steps that wait for your OK, and your meeting notes. Turn on Phone and web in Settings, sign in on your phone with the same account, and your phone reaches Foxl on your computer through the Foxl relay.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/phone-dark.webp" />
-    <img src="assets/readme/phone-light.webp" width="380" alt="The same Foxl chat in the phone layout: the address-changes file Foxl saved, with its table, then a new message, Remind me Sunday, Nov 8 at 6 pm to do the DMV change and check my voter registration, and Foxl's reply that the reminder is set for Sunday, Nov 8 at 6:00 PM Pacific." />
+    <img src="assets/readme/phone-light.webp" width="380" alt="Foxl on iPhone, in the Foxl chat: the Weekday morning move brief says four nights to Saturday's move and two things need you today, with a card listing Book Freight elevator, Cancel Old internet and Movers' arrival time, and See all 4." />
   </picture>
 </p>
-<p align="center"><sub>Later, from the phone: the saved table, then a reminder for the day after the move. Foxl's phone layout on 0.9.9.</sub></p>
+<p align="center"><sub>The morning brief a schedule posted, on the phone. The Foxl 0.11.0 iPhone app on the same made-up week.</sub></p>
 
-[Explore Desktop](https://docs.foxl.ai/docs/desktop) · [Set up your browser](https://docs.foxl.ai/docs/get-started/chrome-extension) · [Connect your phone](https://docs.foxl.ai/docs/get-started/desktop-relay)
+[Connect your phone](https://docs.foxl.ai/docs/get-started/desktop-relay)
 
-### Notes · Keep the conversation.
+### Notes · Your next meeting. With you in mind.
 
-Record a meeting, or import a recording or a transcript you already have. Notes writes the summary with action items, owners and dates, and the AI Assistant beside it has the whole transcript: ask what you owe by Wednesday, or have it draft the follow-up email. On Desktop, Notes can use saved memories and look up earlier chats, bringing useful context into your next meeting.
+Record a meeting, or bring a transcript from Zoom, Google Meet or Teams. Notes writes the summary with the decisions, owners and dates, and the AI Assistant beside it can draft the follow-up email or answer what you owe by Wednesday. On your computer, Notes can use saved memories and look up past chats, so its answers fit you.
+
+**Live translation.** On the desktop, the Live panel floats above your meeting app with captions as people speak and a translation under each line, in the language you choose.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/notes-dark.webp" />
-    <img src="assets/readme/notes-light.webp" width="100%" alt="Foxl Notes on a Mac with a sample meeting, Newsletter relaunch sync. The Summary tab lists the key points and six action items with owners and days, and the AI Assistant beside it has drafted a follow-up email to Daniel and Priya with what was decided, who owns what, and the dates." />
+    <img src="assets/readme/notes-light.webp" width="100%" alt="Foxl Notes on a Mac with a sample meeting, Newsletter relaunch sync, on its Summary tab: the first issue stays on November 4, Daniel needs two more days to fix the header image on phones, and Maya writes the welcome email, then three action items with owners and dates." />
   </picture>
 </p>
-<p align="center"><sub>A made-up three-person meeting, imported as a transcript. The summary, the action items and the email draft are Foxl's own output on 0.9.9.</sub></p>
+<p align="center"><sub>A made-up meeting's summary and action items. The Foxl 0.11.0 desktop app on test data.</sub></p>
 
 [Meet Foxl Notes](https://foxl.ai/notes) · [Read the Notes guide](https://docs.foxl.ai/docs/notes)
 
 ## Your models. Your agents. Your keys.
 
-Foxl Desktop supports three ways to connect a model:
+Switch models mid-conversation; nothing is locked to one vendor.
 
 | Connection | Examples |
 | :--- | :--- |
-| **Subscription sign-in** | Claude Pro / Max and ChatGPT Plus / Pro through their supported CLI sign-ins; Gemini CLI credentials |
-| **Provider API key** | Anthropic, OpenAI, Google, Amazon Bedrock, and OpenAI-compatible providers |
+| **Foxl credits** | Foxl's own models, on the free credits your account gets |
+| **Subscription sign-in** | ChatGPT Plus / Pro, and Antigravity CLI (agy), through their sign-ins on your computer |
+| **Provider API key** | Anthropic, OpenAI, Google, Amazon Bedrock, OpenRouter, and other OpenAI-compatible providers |
 | **Local inference** | Ollama, LM Studio, and vLLM on your own hardware |
 
 Available models and usage limits depend on your provider and account. The [provider setup guide](https://docs.foxl.ai/docs/desktop/providers) covers the current integrations and connection steps.
 
 ## Your data and permissions
 
-**Desktop storage is local.** Conversations, workspace files, and agent memory live on your computer. You can read, edit, or delete the Markdown files used for memory.
+**Your computer keeps your work.** Conversations, workspace files, and agent memory live on your computer. You can read, edit, or delete the Markdown files used for memory.
 
-**Connected providers process what you send them.** Cloud models, transcription providers, and connected services have their own data flows. Desktop also supports local models and local transcription.
+**Connected providers process what you send them.** Cloud models, transcription providers, and connected services have their own data flows. Foxl also supports local models and local transcription.
 
-**Remote access is optional.** Connect your phone or browser to your Desktop through the Foxl relay when you need your computer's tools. The relay documentation explains the transport protections and data flows for each feature.
+**Remote access is optional.** Connect your phone or browser to your computer through the Foxl relay when you need your computer's tools. The relay documentation explains the transport protections and data flows for each feature.
+
+**The Foxl computer is kept apart.** A chat on the Foxl computer works with what you give it in that chat and the public web, and never gets your Mac's files or memory.
 
 [Security & privacy](https://foxl.ai/security) · [Desktop relay](https://docs.foxl.ai/docs/get-started/desktop-relay) · [Privacy policy](https://foxl.ai/privacy)
 
 ## Find your way around
 
-- **[Getting started](https://docs.foxl.ai/docs/get-started)** — installation, your first conversation, and connecting devices.
-- **[Desktop guide](https://docs.foxl.ai/docs/desktop)** — providers, tools, skills, memory, and scheduling.
-- **[Notes guide](https://docs.foxl.ai/docs/notes)** — recording, transcription, summaries, and meeting context.
-- **[Changelog](https://foxl.ai/changelog)** — what changed in each release.
-- **[Blog](https://foxl.ai/blog)** — product decisions and the engineering behind them.
+- **[Getting started](https://docs.foxl.ai/docs/get-started)**: installation, your first conversation, and connecting devices.
+- **[Desktop guide](https://docs.foxl.ai/docs/desktop)**: providers, tools, skills, memory, and scheduling.
+- **[Notes guide](https://docs.foxl.ai/docs/notes)**: recording, transcription, summaries, and meeting context.
+- **[Changelog](https://foxl.ai/changelog)**: what changed in each release.
+- **[Blog](https://foxl.ai/blog)**: product decisions and the engineering behind them.
 
 ## Feedback and security
 
